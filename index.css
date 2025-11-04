@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid black;
+    margin-top: 10px;
+    margin-bottom: 16px;
+    min-height: 100px;
+}
+
+main > h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.google-map{
+    border: 2px solid black;
+    width: 800px;
+    height: 500px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.local-shops{
+    display: grid;
+    grid-template-columns: repeat(2, 500px);
+    justify-items: center;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    max-width: 1000px;
+}
+.shop{
+    text-align: center;
+}
+
+.local-shops h3{
+    border: 1px solid black;
+    margin: 20px;
+    padding: 20px;
+}
